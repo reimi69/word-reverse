@@ -7,7 +7,7 @@ PHP-класс для переворота букв в каждом слове �
 ## ⚙️ Установка и запуск
 
 ```bash
-git clone https://github.com/<reimi69>/word-reverser.git
+git clone git remote add origin https://github.com/reimi69/word-reverse.git
 cd word-reverser
 composer install
 ```
